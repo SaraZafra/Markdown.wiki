@@ -1,13 +1,13 @@
-# **Welcome to the Bioshock wiki!** 🎮  
+# **Welcome to the Bioshock songs wiki!** 🎮  
 
 ![](https://i.pinimg.com/originals/3d/fb/d3/3dfbd38d178bee57ac57fd87000382b1.jpg)
 
 
 
-* Unordered list can use asterisks
-- "Rosalie" - Artie Shaw & His Orchestra.
-+ "I Loves You, Porgy" - Billie Holiday.
-- "Jive at Five" - Count Basie Orchestra.
+
+- ["Rosalie" - Artie Shaw & His Orchestra.](https://www.youtube.com/watch?v=xcBJJkIMgKI)
++ ["I Loves You, Porgy" - Billie Holiday.](https://www.youtube.com/watch?v=aPlXnFR_n7k)
+- ["Jive at Five" - Count Basie Orchestra.](https://www.youtube.com/watch?v=3W-qRk70Jm0)
 
 
 [Click here for Bioshock](Bioshock)
