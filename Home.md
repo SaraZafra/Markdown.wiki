@@ -2,4 +2,4 @@
 
 [Click here for Bioshock](Bioshock)
 
-[Click here for Bioshock 2](Bioshock 2)
+[Click here for Bioshock 2](Bioshock2)
