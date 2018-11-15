@@ -1,3 +1,3 @@
 **Welcome to the Markdown wiki!** ⚰️ 
 
-[](Pagina 1)
+[](Pagina1)
