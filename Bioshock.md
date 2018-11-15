@@ -1,6 +1,6 @@
-💯 💯 
 
-![](https://www.google.es/search?biw=1904&bih=960&tbm=isch&sa=1&ei=16jtW-iSI47rgAaC0J2ICw&q=bioshock+1+portada&oq=bioshock+1+portada&gs_l=img.3...2709.3525.0.3700.8.7.0.0.0.0.94.566.7.7.0....0...1.1.64.img..1.3.262...0j0i67k1j0i30k1j0i24k1j0i19k1.0.jR-K5QchkYw#imgrc=ELDGfV4hhrgPVM:)
+
+![](https://2.bp.blogspot.com/-7kpeUpfvPds/WQNJS2kSNpI/AAAAAAAADUo/JQ4vc0sURu4mSUdE7R8OI_FhGmHPjVd6ACLcB/s1600/Bioshock.jpg)
 
 
 
