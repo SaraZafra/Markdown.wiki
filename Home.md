@@ -7,7 +7,7 @@
 * Unordered list can use asterisks
 - "Rosalie" - Artie Shaw & His Orchestra.
 + "I Loves You, Porgy" - Billie Holiday.
-+ "Jive at Five" - Count Basie Orchestra.
+- "Jive at Five" - Count Basie Orchestra.
 
 
 [Click here for Bioshock](Bioshock)
